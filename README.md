@@ -1,6 +1,6 @@
 # Olist E-Commerce Analytics Dashboard
 
-An end-to-end Data Analytics and Business Intelligence project using **Python, MySQL, SQL and Power BI** to analyze Brazilian E-Commerce sales, customers, products, payments, delivery performance and customer reviews.
+An end-to-end Data Analytics and Business Intelligence project using **Python, MySQL, SQL, Power BI and DAX** to analyze Brazilian E-Commerce sales, customers, products, payments, delivery performance and customer reviews.
 
 ---
 
@@ -8,7 +8,7 @@ An end-to-end Data Analytics and Business Intelligence project using **Python, M
 
 The objective of this project is to analyze the Brazilian Olist E-Commerce dataset and develop an interactive Power BI dashboard for monitoring business performance, customer purchasing behavior, product performance, delivery efficiency and customer satisfaction.
 
-The project follows an end-to-end data analytics workflow, including data understanding, data cleaning, exploratory data analysis, SQL-based business analysis, dashboard development and cross-platform KPI validation.
+The project covers data understanding, data cleaning, exploratory data analysis, SQL-based business analysis, interactive dashboard development and cross-platform KPI validation.
 
 ---
 
@@ -16,11 +16,13 @@ The project follows an end-to-end data analytics workflow, including data unders
 
 - Analyze overall sales and revenue performance.
 - Identify high-performing products and product categories.
-- Understand customer purchasing and repeat purchase behavior.
-- Evaluate payment-method preferences.
-- Monitor delivery performance and late orders.
-- Analyze customer review scores and satisfaction.
+- Understand customer purchasing behavior.
+- Identify repeat customers and purchase frequency.
+- Analyze customer payment preferences.
+- Evaluate delivery efficiency and late orders.
+- Analyze customer reviews and satisfaction.
 - Validate important Power BI KPIs using MySQL.
+- Generate meaningful business insights.
 
 ---
 
@@ -52,40 +54,52 @@ The project follows an end-to-end data analytics workflow, including data unders
 | Python | Data understanding, cleaning and exploratory analysis |
 | Pandas | Data manipulation and cleaning |
 | NumPy | Numerical operations |
-| Matplotlib / Seaborn | Exploratory data visualization |
-| MySQL | Database management and querying |
+| Matplotlib | Data visualization |
+| Seaborn | Exploratory data visualization |
+| Jupyter Notebook | Python-based data analysis |
+| MySQL | Database management |
 | SQL | Business analysis and KPI validation |
 | Power BI | Interactive dashboard development |
 | DAX | Calculated measures and business KPIs |
 | Git | Version control |
-| GitHub | Project documentation and portfolio hosting |
+| GitHub | Project hosting and documentation |
 
 ---
 
 ## Project Workflow
 
 ```text
-Olist Raw Dataset
-        ↓
-Data Understanding
-        ↓
-Data Cleaning using Python
-        ↓
-Exploratory Data Analysis
-        ↓
-MySQL Database Setup
-        ↓
-SQL Business Analysis
-        ↓
-Power BI Data Modeling
-        ↓
-DAX Measures and KPI Development
-        ↓
-Interactive Dashboard
-        ↓
-SQL and Power BI KPI Validation
-        ↓
-Business Insights
+        Brazilian Olist Dataset
+                  │
+                  ▼
+          Data Understanding
+                  │
+                  ▼
+       Data Cleaning using Python
+                  │
+                  ▼
+      Exploratory Data Analysis
+                  │
+                  ▼
+         MySQL Database Setup
+                  │
+                  ▼
+         SQL Business Analysis
+                  │
+                  ▼
+       Power BI Data Modeling
+                  │
+                  ▼
+      DAX Measures and KPI Creation
+                  │
+                  ▼
+       Interactive Dashboard
+                  │
+                  ▼
+       MySQL and Power BI Validation
+                  │
+                  ▼
+          Business Insights
 ```
 
 ---
@@ -106,6 +120,8 @@ Business Insights
 - State-wise performance
 - Payment-method analysis
 
+---
+
 ### 2. Product & Customer Analysis
 
 ![Product and Customer Analysis](Screenshots/02_product_customer_analysis.png)
@@ -118,6 +134,8 @@ Business Insights
 - Top products by revenue
 - Product categories by units sold
 - Product category revenue
+
+---
 
 ### 3. Delivery & Review Analysis
 
@@ -134,19 +152,47 @@ Business Insights
 
 ---
 
+## Power BI Dashboard
+
+The interactive Power BI dashboard contains three main analytical pages designed to monitor E-Commerce business performance.
+
+| Dashboard Page | Focus Area |
+|---|---|
+| Sales Overview | Revenue, orders, customers and sales trends |
+| Product & Customer Analysis | Product performance and customer purchasing behavior |
+| Delivery & Review Analysis | Delivery efficiency and customer satisfaction |
+
+### Power BI Features
+
+- Interactive business KPIs.
+- Multi-page dashboard navigation.
+- Sales and revenue trend analysis.
+- State-wise performance analysis.
+- Customer purchase behavior analysis.
+- Product category analysis.
+- Delivery performance monitoring.
+- Customer review analysis.
+
+**Power BI Dashboard File:**
+
+[Download / View Power BI Dashboard (.pbix)](powerBI/Olist_Ecommerce_Dashboard.pbix)
+
+---
+
 ## Python Data Analysis
 
-Python notebooks were used for initial data understanding, data cleaning and exploratory data analysis.
+Python notebooks were used for data understanding, data cleaning and exploratory data analysis before business reporting.
 
 | Notebook | Description |
 |---|---|
-| `01_Data_Understanding.ipynb` | Dataset structure, columns, data types and initial inspection |
-| `02_Data_Cleaning.ipynb` | Missing values, duplicate records and data preparation |
-| `03_Exploratory_Data_Analysis.ipynb` | Exploratory analysis and data visualization |
+| [01_Data_Understanding.ipynb](python/01_Data_Understanding.ipynb) | Dataset structure, columns, data types and initial inspection |
+| [02_Data_Cleaning.ipynb](python/02_Data_Cleaning.ipynb) | Missing values, duplicate records and data preparation |
+| [03_Exploratory_Data_Analysis.ipynb](python/03_Exploratory_Data_Analysis.ipynb) | Exploratory analysis and data visualization |
 
 ### Python Analysis Objectives
 
 - Understand the structure of the Olist datasets.
+- Inspect columns and data types.
 - Identify missing and duplicate records.
 - Prepare data for further analysis.
 - Explore important numerical and categorical features.
@@ -157,26 +203,39 @@ Python notebooks were used for initial data understanding, data cleaning and exp
 
 ## SQL Business Analysis
 
-MySQL was used to perform structured business analysis across multiple business areas.
+MySQL was used to perform structured business analysis across multiple E-Commerce business areas.
 
 | SQL File | Analysis |
 |---|---|
-| `01_Database_Setup.sql` | Database setup |
-| `02_Data_Exploration.sql` | Initial data exploration |
-| `03_Sales_Analysis.sql` | Sales and revenue analysis |
-| `04_Product_Analysis.sql` | Product and category performance |
-| `05_Customer_Analysis.sql` | Customer and repeat purchase analysis |
-| `06_Payment_Analysis.sql` | Payment-method analysis |
-| `07_Delivery_Analysis.sql` | Delivery performance analysis |
-| `08_Review_Analysis.sql` | Customer review analysis |
-| `09_Python_Data_Cleaning_Documentation.sql` | Python data-cleaning documentation |
-| `10_sql_validation.sql` | Cross-platform KPI validation |
+| [01_Database_Setup.sql](sql/01_Database_Setup.sql) | Database setup |
+| [02_Data_Exploration.sql](sql/02_Data_Exploration.sql) | Initial data exploration |
+| [03_Sales_Analysis.sql](sql/03_Sales_Analysis.sql) | Sales and revenue analysis |
+| [04_Product_Analysis.sql](sql/04_Product_Analysis.sql) | Product and category performance |
+| [05_Customer_Analysis.sql](sql/05_Customer_Analysis.sql) | Customer and repeat purchase analysis |
+| [06_Payment_Analysis.sql](sql/06_Payment_Analysis.sql) | Payment-method analysis |
+| [07_Delivery_Analysis.sql](sql/07_Delivery_Analysis.sql) | Delivery performance analysis |
+| [08_Review_Analysis.sql](sql/08_Review_Analysis.sql) | Customer review analysis |
+| [09_Python_Data_Cleaning_Documentation.sql](sql/09_Python_Data_Cleaning_Documentation.sql) | Python data-cleaning documentation |
+| [10_sql_validation.sql](sql/10_sql_validation.sql) | Cross-platform KPI validation |
+
+### SQL Analysis Coverage
+
+- Revenue analysis.
+- Delivered order analysis.
+- Product category performance.
+- Customer purchasing behavior.
+- Repeat customer analysis.
+- Payment-method distribution.
+- Delivery performance.
+- Late-order analysis.
+- Customer review score analysis.
+- Business KPI verification.
 
 ---
 
 ## SQL and Power BI Validation
 
-Four important KPIs were validated using MySQL and compared with Power BI to verify consistency.
+Four important KPIs were validated using MySQL and compared with Power BI to verify consistency between the analytical platforms.
 
 | Metric | MySQL Result | Power BI Result | Status |
 |---|---:|---:|---|
@@ -198,7 +257,7 @@ Four important KPIs were validated using MySQL and compared with Power BI to ver
 ### Why KPI Validation Matters
 
 - Improves confidence in dashboard calculations.
-- Helps identify inconsistencies between analytical platforms.
+- Identifies inconsistencies between analytical platforms.
 - Verifies important business measures.
 - Supports reliable business reporting.
 - Demonstrates cross-platform data validation.
@@ -246,19 +305,23 @@ The dataset contains information about Brazilian E-Commerce orders, customers, p
 
 ---
 
-## Data Dictionary
+## Project Documentation
 
-The repository includes a data dictionary document to support understanding of the dataset and its fields.
+The project includes supporting documents for dataset understanding and validation.
 
-**File:** `Documentation/Data_Dictionary.docx`
+| Document | Description |
+|---|---|
+| [Data Dictionary](Documentation/Data_Dictionary.docx) | Dataset fields and column definitions |
+| [Validated Data Report](Documentation/Phase_11_Validated_Data.docx) | Data validation and KPI verification documentation |
 
-The data dictionary helps with:
+### Documentation Objectives
 
-- Understanding dataset columns.
-- Interpreting business-related fields.
-- Supporting data preparation.
-- Maintaining consistent analysis.
-- Improving project documentation.
+- Improve dataset understanding.
+- Explain important data fields.
+- Support data preparation and analysis.
+- Document validation activities.
+- Maintain consistent business reporting.
+- Improve project reproducibility.
 
 ---
 
@@ -284,7 +347,8 @@ Olist-Ecommerce-Analytics/
 │   ├── 09_Python_Data_Cleaning_Documentation.sql
 │   └── 10_sql_validation.sql
 │
-├── PowerBI/
+├── powerBI/
+│   └── Olist_Ecommerce_Dashboard.pbix
 │
 ├── Screenshots/
 │   ├── 01_sales_overview.png
@@ -294,7 +358,8 @@ Olist-Ecommerce-Analytics/
 │   └── 05_PowerBI_validation.png
 │
 ├── Documentation/
-│   └── Data_Dictionary.docx
+│   ├── Data_Dictionary.docx
+│   └── Phase_11_Validated_Data.docx
 │
 ├── .gitignore
 └── README.md
@@ -304,50 +369,64 @@ Olist-Ecommerce-Analytics/
 
 ## How to Run This Project
 
-### Step 1: Download the Dataset
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/aditya280505/olist-ecommerce-analytics.git
+```
+
+```bash
+cd olist-ecommerce-analytics
+```
+
+### Step 2: Download the Dataset
 
 1. Visit the Kaggle dataset page.
 2. Review the dataset license.
 3. Download the dataset.
 4. Extract the CSV files.
 
-### Step 2: Run Python Notebooks
+### Step 3: Run Python Notebooks
 
-1. Open the `python/` folder.
-2. Run `01_Data_Understanding.ipynb`.
-3. Run `02_Data_Cleaning.ipynb`.
-4. Run `03_Exploratory_Data_Analysis.ipynb`.
+1. Install Python and Jupyter Notebook.
+2. Install the required Python libraries.
+3. Open the `python/` folder.
+4. Run `01_Data_Understanding.ipynb`.
+5. Run `02_Data_Cleaning.ipynb`.
+6. Run `03_Exploratory_Data_Analysis.ipynb`.
 
-### Step 3: Set Up MySQL
+### Step 4: Set Up MySQL
 
-1. Open MySQL.
+1. Open MySQL or MySQL Workbench.
 2. Create the required database.
 3. Import the required CSV files.
 4. Execute the SQL scripts in the appropriate order.
 
-### Step 4: Run SQL Analysis
+### Step 5: Run SQL Analysis
 
 Execute the SQL scripts from the `sql/` folder to explore:
 
-- Sales performance
-- Product performance
-- Customer behavior
-- Payment methods
-- Delivery performance
-- Customer reviews
+- Sales performance.
+- Product performance.
+- Customer behavior.
+- Payment methods.
+- Delivery performance.
+- Customer reviews.
 
-### Step 5: Open Power BI Dashboard
+### Step 6: Open Power BI Dashboard
 
-1. Open the Power BI project file, if available in the repository.
-2. Update the data-source connection if required.
-3. Refresh the data.
-4. Explore the interactive dashboard pages.
+1. Install Microsoft Power BI Desktop.
+2. Open `powerBI/Olist_Ecommerce_Dashboard.pbix`.
+3. Update the MySQL data-source connection if required.
+4. Refresh the data.
+5. Explore the three interactive dashboard pages.
 
-### Step 6: Validate KPIs
+### Step 7: Validate KPIs
 
-1. Execute `10_sql_validation.sql`.
+1. Execute `sql/10_sql_validation.sql`.
 2. Compare the MySQL results with Power BI.
 3. Verify the reported KPI values.
+4. Refer to the validation screenshots and supporting documentation.
 
 ---
 
@@ -363,13 +442,14 @@ The original dataset can be downloaded from Kaggle. Users should review the data
 
 - End-to-end E-Commerce data analytics workflow.
 - Python-based data understanding, cleaning and EDA.
-- Structured SQL business analysis.
-- Interactive Power BI dashboard.
-- Multi-page business performance analysis.
-- Customer purchasing and retention analysis.
-- Delivery and customer satisfaction analysis.
+- Three Python notebooks.
+- Ten structured SQL scripts.
+- Three-page interactive Power BI dashboard.
+- Twelve reported business KPIs.
+- Sales, product, customer, payment, delivery and review analysis.
 - MySQL and Power BI KPI validation.
-- Documented repository structure.
+- Five dashboard and validation screenshots.
+- Supporting data dictionary and validation documentation.
 - Business-focused analytical insights.
 
 ---
