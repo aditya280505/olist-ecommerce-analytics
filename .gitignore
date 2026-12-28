@@ -1,0 +1,30 @@
+# Raw datasets
+data/
+*.csv
+*.xlsx
+*.zip
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.log
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
