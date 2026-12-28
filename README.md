@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  An end-to-end data analytics project that transforms Brazilian e-commerce data into actionable business insights through Python analysis, SQL queries, interactive Power BI dashboards and cross-tool data validation.
+  An end-to-end data analytics project that transforms Brazilian e-commerce data into actionable business insights using Python, MySQL, Power BI and cross-tool KPI validation.
 </p>
 
 <p align="center">
@@ -24,36 +24,46 @@
   <img src="https://img.shields.io/badge/Project-End--to--End_Analytics-2563EB?style=flat-square" alt="Project Type"/>
 </p>
 
-<p align="center">
-  <a href="#business-insights">Business Insights</a> &nbsp;|&nbsp;
-  <a href="#power-bi-dashboard">Dashboard</a> &nbsp;|&nbsp;
-  <a href="#data-validation">Validation</a> &nbsp;|&nbsp;
-  <a href="#project-workflow">Workflow</a> &nbsp;|&nbsp;
-  <a href="#repository-structure">Repository</a>
-</p>
+---
+
+## Table of Contents
+
+| No. | Section | Description |
+|:---:|---|---|
+| 01 | [Project Overview](#project-overview) | Business objectives |
+| 02 | [Dataset Overview](#dataset-overview) | Data source and coverage |
+| 03 | [Key Performance Indicators](#key-performance-indicators) | Business metrics |
+| 04 | [Business Insights](#business-insights) | Analytical findings |
+| 05 | [Power BI Dashboard](#power-bi-dashboard) | Four interactive pages |
+| 06 | [Data Validation](#data-validation) | SQL and Power BI comparison |
+| 07 | [Project Workflow](#project-workflow) | Analytics methodology |
+| 08 | [Tools and Technologies](#tools-and-technologies) | Technical stack |
+| 09 | [Repository Structure](#repository-structure) | Project files |
+| 10 | [Business Recommendations](#business-recommendations) | Actionable insights |
+| 11 | [Limitations](#limitations) | Project constraints |
+| 12 | [Future Scope](#future-scope) | Potential improvements |
+| 13 | [Author](#author) | Developer and contact details |
 
 ---
 
-## Project Overview
+## 01. Project Overview
 
 This project analyzes the **Brazilian E-Commerce Public Dataset by Olist** to understand sales performance, customer purchasing behavior, product demand, delivery efficiency and customer satisfaction.
 
-The project follows a complete analytics workflow, starting from raw data exploration and business-oriented SQL analysis to interactive dashboard development and cross-validation of key metrics.
-
-The main objective is to transform transactional data into meaningful insights that support business decision-making.
+The project follows a complete analytics workflow, starting from data exploration and SQL-based business analysis to interactive dashboard development and cross-validation of key business metrics.
 
 ### Business Objectives
 
 - Analyze overall revenue, orders and sales trends.
 - Identify high-performing product categories.
-- Understand customer distribution and repeat purchasing behavior.
-- Evaluate delivery performance across different periods.
-- Analyze the relationship between delivery delays and customer reviews.
-- Validate important business KPIs across SQL and Power BI.
+- Understand customer purchasing and repeat-order behavior.
+- Evaluate delivery efficiency.
+- Analyze customer satisfaction and review scores.
+- Validate important business KPIs using SQL and Power BI.
 
 ---
 
-## Dataset Overview
+## 02. Dataset Overview
 
 | Attribute | Description |
 |---|---|
@@ -80,7 +90,7 @@ The dataset contains interconnected information related to:
 
 ---
 
-## Key Performance Indicators
+## 03. Key Performance Indicators
 
 <p align="center">
   <img src="assets/kpis.svg" width="100%" alt="Olist E-Commerce KPI Summary"/>
@@ -103,67 +113,55 @@ The dataset contains interconnected information related to:
 
 ---
 
-## Business Insights
+## 04. Business Insights
 
-### 1. Sales and Revenue Performance
+### Sales Performance
 
 - The platform generated **R$ 13.22 million** in total revenue.
 - A total of **96,478 delivered orders** were analyzed.
-- The average order value reached **R$ 137.04**.
+- The average order value was **R$ 137.04**.
 - Approximately **110,197 product units** were sold.
 
-**Business Recommendation:** Focus on high-value product categories and monitor average order value to identify opportunities for revenue growth.
-
-### 2. Product Performance
+### Product Performance
 
 - The top five product categories contributed approximately **40% of total revenue**.
 - Health & Beauty generated approximately **R$ 1.23 million** in revenue.
-- Product demand was concentrated among several major categories.
+- Several major categories contributed a significant share of overall sales.
 
-**Business Recommendation:** Prioritize inventory planning and promotional strategies for consistently high-performing categories.
-
-### 3. Customer Behavior
+### Customer Behavior
 
 - The analysis identified **93,358 delivered customers**.
-- Only **2,801 customers** made repeat purchases.
+- Approximately **2,801 customers** made repeat purchases.
 - The repeat customer rate was approximately **3%**.
+- Customer retention represents an opportunity for business improvement.
 
-**Business Recommendation:** Introduce customer retention strategies such as personalized offers, loyalty programs and targeted remarketing.
-
-### 4. Delivery Performance
+### Delivery Performance
 
 - Average delivery time was **12.50 days**.
 - Approximately **91.88% of deliveries** were completed on time.
 - The late delivery rate was **8.11%**.
 - Monthly average delivery time varied from approximately **16.9 days in February 2018** to **7.7 days in August 2018**.
 
-**Business Recommendation:** Monitor regional delivery performance and identify recurring logistical bottlenecks.
-
-### 5. Customer Satisfaction
+### Customer Satisfaction
 
 - The overall average review score was **4.16 out of 5**.
 - On-time deliveries received an average review score of approximately **4.29**.
 - Late deliveries received an average review score of approximately **2.57**.
+- Delivery reliability is an important area to monitor alongside customer satisfaction.
 
-**Business Recommendation:** Improve delivery reliability and proactively communicate with customers when delays occur.
-
-### 6. Payment Behavior
+### Payment Behavior
 
 - Credit cards accounted for approximately **77% of payment transactions**.
 - Credit cards were the dominant payment method in the analyzed dataset.
 
-**Business Recommendation:** Maintain a reliable card payment experience while monitoring alternative payment preferences.
-
 ---
 
-## Power BI Dashboard
+## 05. Power BI Dashboard
 
-The interactive Power BI dashboard consists of **four dedicated pages**, covering business performance, product and customer analysis, operational efficiency and KPI verification.
-
-### Dashboard Pages
+The Power BI dashboard consists of **four dedicated pages**, covering sales performance, customer behavior, product analysis, delivery efficiency, customer satisfaction and KPI validation.
 
 | Page | Dashboard | Business Focus |
-|---|---|---|
+|:---:|---|---|
 | 01 | Sales Overview | Revenue, orders and sales trends |
 | 02 | Product & Customer Analysis | Product performance and customer behavior |
 | 03 | Delivery & Review Analysis | Delivery efficiency and customer satisfaction |
@@ -171,102 +169,71 @@ The interactive Power BI dashboard consists of **four dedicated pages**, coverin
 
 ### Page 01 — Sales Overview
 
-Provides a high-level view of revenue performance, order volume and overall business trends.
+Provides a high-level view of revenue performance, order volume and sales trends.
 
 <p align="center">
   <img src="Screenshots/01_sales_overview.png" width="100%" alt="Olist Sales Overview Dashboard"/>
 </p>
 
-**Key Analysis:**
-
-- Total revenue and delivered orders
-- Average order value
-- Monthly sales trends
-- Overall sales performance
-
 ### Page 02 — Product & Customer Analysis
 
-Focuses on product category performance, customer distribution and purchasing behavior.
+Analyzes product category performance, customer distribution and purchasing behavior.
 
 <p align="center">
   <img src="Screenshots/02_product_customer_analysis.png" width="100%" alt="Olist Product and Customer Analysis Dashboard"/>
 </p>
 
-**Key Analysis:**
-
-- Revenue by product category
-- Customer distribution
-- Product performance
-- Repeat customer behavior
-
 ### Page 03 — Delivery & Review Analysis
 
-Evaluates operational performance and customer satisfaction using delivery and review metrics.
+Evaluates delivery efficiency, operational performance and customer satisfaction.
 
 <p align="center">
   <img src="Screenshots/03_delivery_review_analysis.png" width="100%" alt="Olist Delivery and Review Analysis Dashboard"/>
 </p>
 
-**Key Analysis:**
-
-- Average delivery time
-- Late and on-time deliveries
-- Delivery trends
-- Customer review scores
-
 ### Page 04 — Power BI Validation
 
-A dedicated verification page designed to compare key Power BI calculations with independently calculated SQL results.
+A dedicated verification page designed to compare important Power BI measures with independently calculated SQL results.
 
 <p align="center">
-  <img src="Screenshots/05_PowerBI_validation.png" width="100%" alt="Olist Power BI KPI Validation Dashboard"/>
+  <img src="Screenshots/05_PowerBI_validation.png" width="100%" alt="Olist Power BI Validation Dashboard"/>
 </p>
-
-**Key Analysis:**
-
-- Total revenue verification
-- Delivered order count verification
-- Average order value verification
-- Average delivery time verification
-- SQL and Power BI metric comparison
 
 ---
 
-## Data Validation
+## 06. Data Validation
 
-To improve the reliability and consistency of the analysis, four important business KPIs were independently calculated using **MySQL and Power BI**.
+Four important business KPIs were independently calculated using **MySQL and Power BI** to verify consistency across both analytical tools.
 
-The SQL validation script was executed separately, and the resulting values were compared with the Power BI validation page.
+### Cross-Tool KPI Comparison
 
-### Cross-Tool KPI Verification
-
-| KPI | MySQL Result | Power BI Result | Status |
-|---|---:|---:|---|
+| KPI | MySQL | Power BI | Status |
+|---|---:|---:|:---:|
 | Total Revenue | R$ 13,221,498.11 | R$ 13,221,498.11 | Matched |
 | Delivered Orders | 96,478 | 96,478 | Matched |
 | Average Order Value | R$ 137.04 | R$ 137.04 | Matched |
 | Average Delivery Time | 12.50 days | 12.50 days | Matched |
 
-**Validation Result: 4 out of 4 KPIs matched successfully.**
+**Validation Result: 4/4 KPIs matched successfully.**
 
-### SQL Validation Output
+### SQL Verification Output
 
 <p align="center">
-  <img src="Screenshots/04_SQL_Verification.png" width="100%" alt="MySQL KPI Verification Results"/>
+  <img src="Screenshots/04_SQL_Verification.png" width="100%" alt="MySQL KPI Verification Output"/>
 </p>
 
-### Validation Files
+### Validation Resources
 
-| File | Description |
+| Resource | Description |
 |---|---|
 | [SQL Validation Script](sql/10_sql_validation.sql) | Independent KPI calculations |
-| [SQL Verification Screenshot](Screenshots/04_SQL_Verification.png) | Executed SQL validation results |
-| [Power BI Validation Screenshot](Screenshots/05_PowerBI_validation.png) | Power BI verification page |
+| [SQL Verification Output](Screenshots/04_SQL_Verification.png) | Executed MySQL results |
+| [Power BI Validation Page](Screenshots/05_PowerBI_validation.png) | Dashboard verification page |
 | [Validated Data Document](Documentation/Phase_11_Validated_Data.docx) | Validation documentation |
 
 ---
 
-## Project Workflow
+## 07. Project Workflow
 
 ```mermaid
 flowchart TD
@@ -279,7 +246,7 @@ flowchart TD
     F --> G["Power BI Data Modeling"]
     G --> H["Interactive Dashboard"]
     H --> I["SQL and Power BI Validation"]
-    I --> J["Business Insights and Recommendations"]
+    I --> J["Business Insights"]
 
     style A fill:#0F172A,stroke:#38BDF8,color:#FFFFFF
     style C fill:#1E3A5F,stroke:#60A5FA,color:#FFFFFF
@@ -287,3 +254,126 @@ flowchart TD
     style H fill:#14532D,stroke:#4ADE80,color:#FFFFFF
     style I fill:#14532D,stroke:#4ADE80,color:#FFFFFF
     style J fill:#164E63,stroke:#22D3EE,color:#FFFFFF
+```
+
+### Project Phases
+
+| Phase | Activity | Deliverable |
+|:---:|---|---|
+| 01 | Data Understanding | Dataset structure and relationships |
+| 02 | Python Analysis | Exploratory data analysis |
+| 03 | SQL Analysis | Business queries and KPIs |
+| 04 | Power BI Development | Four-page interactive dashboard |
+| 05 | Data Validation | Verified business metrics |
+| 06 | Business Interpretation | Insights and recommendations |
+
+---
+
+## 08. Tools and Technologies
+
+| Tool | Application |
+|---|---|
+| Python | Data analysis |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Exploratory visualization |
+| MySQL | Business analysis and KPI validation |
+| Power BI | Dashboard development |
+| Power Query | Data preparation |
+| DAX | Measures and calculations |
+| Jupyter Notebook | Exploratory analysis |
+| Git & GitHub | Version control and documentation |
+
+---
+
+## 09. Repository Structure
+
+```text
+Olist-Ecommerce-Analytics/
+│
+├── assets/
+│   ├── banner.svg
+│   └── kpis.svg
+│
+├── Documentation/
+│   ├── Data_Dictionary.docx
+│   └── Phase_11_Validated_Data.docx
+│
+├── python/
+│   └── Analysis Notebooks
+│
+├── sql/
+│   ├── Business Analysis Scripts
+│   └── 10_sql_validation.sql
+│
+├── powerBI/
+│   └── Olist_Ecommerce_Dashboard.pbix
+│
+├── Screenshots/
+│   ├── 01_sales_overview.png
+│   ├── 02_product_customer_analysis.png
+│   ├── 03_delivery_review_analysis.png
+│   ├── 04_SQL_Verification.png
+│   └── 05_PowerBI_validation.png
+│
+├── .gitignore
+└── README.md
+```
+
+### Project Resources
+
+| Resource | Description |
+|---|---|
+| [Power BI Dashboard](powerBI/Olist_Ecommerce_Dashboard.pbix) | Complete four-page dashboard |
+| [Python Analysis](python/) | Exploratory analysis notebooks |
+| [SQL Analysis](sql/) | Business analysis and validation scripts |
+| [Data Dictionary](Documentation/Data_Dictionary.docx) | Dataset field descriptions |
+| [Validated Data](Documentation/Phase_11_Validated_Data.docx) | KPI verification documentation |
+| [Screenshots](Screenshots/) | Dashboard and SQL outputs |
+
+---
+
+## 10. Business Recommendations
+
+| Business Area | Recommended Action |
+|---|---|
+| Revenue | Focus on high-performing product categories |
+| Customer Retention | Introduce loyalty and repeat-purchase strategies |
+| Product Management | Prioritize inventory for high-demand categories |
+| Logistics | Identify and reduce recurring delivery delays |
+| Customer Experience | Improve delivery communication and reliability |
+| Payments | Maintain a smooth and reliable payment experience |
+
+---
+
+## 11. Limitations
+
+- Historical dataset covering 2016–2018.
+- Profit and operational cost data are unavailable.
+- Validation covers four selected business KPIs.
+
+---
+
+## 12. Future Scope
+
+- Sales and demand forecasting.
+- RFM-based customer segmentation.
+- Customer lifetime value analysis.
+- Delivery delay prediction.
+- Automated KPI validation.
+- Automated dashboard refresh pipelines.
+
+---
+
+## 13. Author
+
+**Aditya Borgaonkar**
+
+Data Analytics & AI Undergraduate
+
+B.Tech Computer Science and Engineering (AI & Analytics)  
+MIT Art, Design and Technology University, Pune
+
+**GitHub:** [aditya280505](https://github.com/aditya280505)  
+**Email:** [borgaonkaraditya1@gmail.com](mailto:borgaonkaraditya1@gmail.com)
